@@ -33,7 +33,7 @@ The raw files (~170 MB) are not committed. `data/world_grid_carbon_intensity_emb
 
 Outputs: `output/results.json`, `output/tables/*.csv`, `output/figures/*.png`.
 
-## Changes in the NHSJS revision
+## Changes in major revision
 
 | Reviewer comment | Change |
 |---|---|
